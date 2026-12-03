@@ -7,13 +7,13 @@ Configuration files for the TEC Peltier controller(s)
 2. Launch the TEC Configuration Software program.
 3. Power on the TEC controller and connect via USB-B connector to the PC.
 
-## Installation of configuration file
+## Installing the configuration file
 
 1. Import the XML Config via the File -> Import XML Config: ![alt text](assets/select_xml.png)
 2. The software might ask you for the necessary firmware update. Allow if available.
 3. In order to upload the XML configuration to controller press the "Unsaved parameters." button in right bottom corner.![alt text](assets/save_xml.png)
 
-## Creating of configuration file
+## Updating the configuration file
 
 1. Import the previous latest XML Config as described below.
 2. Change the parameters you find worth changing.
