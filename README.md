@@ -19,7 +19,8 @@ Configuration files for the TEC Peltier controller(s)
 2. Change the parameters you find worth changing.
 3. Update the "User notes" with the next version "vX.Y.Z" -> "vX.Y.M"
 4. Update the version shown on the boot. Open the display tab, find the line containing "vX.Y.Z" and change to the same "vX.Y.M". (Currently, the Display lines cannot be formatted with the "User Notes")
-5. Export the XML Config via the File -> Export XML Config.  
+5. Export the XML Config via the File -> Export XML Config.
+6. Propose a Pull Request with the updated file (best practice) or push the commit with the updated file (accepatable but try to avoid).
 
 ## Support
 Ask @lrlunin for any of questions regarding the TEC Peltier controller(s).
